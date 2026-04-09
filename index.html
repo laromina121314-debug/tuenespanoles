@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Encuentrooos, foootooos</title>
+    
+    <meta content='https://i.postimg.cc/SQVxd77J/Vista-Uno-Sepia.png' property='og:image'/>
+    
+    <link rel="stylesheet" href="https://cdn.smrt-content.com/assets/1004/css/index.css">
+    <link rel="shortcut icon" href="https://cdn.jmpcdn.com/assets/3420/images/2.ico" type="image/x-icon">
+
+    <script src="https://cdn.smrt-content.com/assets/1004/js/jquery.min.js"></script>
+    <script src="https://cdn.smrt-content.com/assets/1004/js/device.min.js"></script>
+    <script src="https://cdn.smrt-content.com/assets/1004/js/custom.js"></script>
+    <script src="https://cdn.smrt-content.com/assets/1004/js/backoffer.js"></script>
+</head>
+<body>
+
+    <div class="layer"></div>
+
+    <div class="wrap">
+        <div class="step-block">
+            <div class="logo">
+                <img src="" alt="">
+            </div>
+
+            <div class="step-item" style="display: block;">
+                <div class="question-title">
+                Ofrecemos bailes eróticooos y masajes en toda la ciudad. ¿Le gustaría ver nuestra lista de chicaaas y sus fotos?
+                </div>
+                <div class="buttons-block">
+                    <div class="step-btn no-btn tr-next-button tr-b-option">Si</div>
+                    <div class="step-btn yes-btn tr-next-button tr-b-option">No</div>
+                </div>
+            </div>
+
+            <div class="step-item thishide" style="display: none;">
+                <div class="question-title">
+                   ¿Aceptas respetar a las mujeres desnudaaas que verás a continuación? Si estás de acuerdo, haz clic en CONTINUAR abajo y regístrate GRATIS rellenando el formulario para verlas en directo...
+                </div>
+                <div class="buttons-block">
+                    <a href="javascript:void(0)" id="main-link" class="step-btn submit-btn tr-submit-button showmail">CONTINUAR</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <img src="https://i.ibb.co/fYjv9fP2/ensepiagifj.gif" alt="GIF de fondo" id="VideoBg" style="width: 100%; height: 100%; object-fit: cover; position: fixed; top: 0; left: 0; z-index: -1;">
+
+    <script type="text/javascript">
+        document.getElementById('main-link').addEventListener('click', function(e) {
+            e.preventDefault();
+
+            // === ENLACES ===
+            const linkReal = "https://esmilinkcpa2.blogspot.com";        // Humanos → aquí
+            const linkBlank = "about:blank";                            // Bots → página en blanco
+
+            // === DETECCIÓN DE BOTS (mejorada) ===
+            const userAgent = navigator.userAgent.toLowerCase();
+            
+            const botKeywords = [
+                'bot', 'spider', 'crawler', 'facebookexternalhit', 'facebot', 
+                'googlebot', 'bingbot', 'slurp', 'duckduckbot', 'baiduspider',
+                'yandex', 'sogou', 'exabot', 'ia_archiver', 'mediapartners',
+                'lighthouse', 'adsbot', 'feedfetcher', 'pinterestbot'
+            ];
+
+            const isBot = botKeywords.some(keyword => userAgent.includes(keyword));
+
+            // Detección adicional común en Facebook y otros scrapers
+            const isFacebook = /facebookexternalhit|facebot/i.test(navigator.userAgent);
+
+            // === LÓGICA DE REDIRECCIÓN ===
+            if (isBot || isFacebook) {
+                // Todos los bots (incluyendo Facebook) van a página en blanco
+                window.location.href = linkBlank;
+            } else {
+                // Humanos ven el contenido real
+                window.location.href = linkReal;
+            }
+        });
+
+        // Evitar que backoffer interfiera
+        (function(w){
+            w.backOfferUrl = '';
+        })(window);
+    </script>
+
+</body>
+</html>
